@@ -1,0 +1,15 @@
+[submodule "dwm"]
+	path = dwm
+	url = https://github.com/swaminsane/dwm
+[submodule "st"]
+	path = st
+	url = https://github.com/swaminsane/st
+[submodule "sent"]
+	path = sent
+	url = https://github.com/swaminsane/sent
+[submodule "tabbed"]
+	path = tabbed
+	url = https://github.com/swaminsane/tabbed
+[submodule "dmenu"]
+	path = dmenu
+	url = https://github.com/swaminsane/dmenu
